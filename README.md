@@ -12,7 +12,7 @@ Extensive experiments on **MMG-Pop**, comprising four datasets across **Bluesky*
 These findings establish a unified foundation for future research on social dynamics modeling and intervention under heterogeneous modalities and socially aware agentic ecosystem paradigms.
 
 
-Access dataset: https://huggingface.co/datasets/anonymoususer54829/MMG-Pop
+Access dataset: https://huggingface.co/datasets/utkarsh-sahu/MMG-Pop
 
 ## Data Layout
 
