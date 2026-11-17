@@ -14,6 +14,8 @@ These findings establish a unified foundation for future research on social dyna
 
 Access dataset: https://huggingface.co/datasets/utkarsh-sahu/MMG-Pop
 
+Access dataset images: [Link](https://drive.google.com/drive/folders/16c_zRgLKFJoHVTqcLtblXxJzpqoA_uuN)
+
 ## Data Layout
 
 Place downloaded datasets under `datasets/`:
