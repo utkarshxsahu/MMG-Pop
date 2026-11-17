@@ -1,6 +1,8 @@
 # MMG-Pop
 
-Code repository for the MMG-Pop (Multimodal Graph-based Popularity Prediction) benchmark.
+Code repository for the MMG-Pop (Multimodal Graph-based Popularity Prediction) benchmark. 
+
+Paper Link: [Link](https://arxiv.org/abs/2606.27539)
 
 ## Abstract
 
