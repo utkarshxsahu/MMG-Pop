@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MMG-Pop: a multimodal graph-based social media popularity prediction benchmark. Paper, code, dataset and citation.">
+<title>MMG-Pop | NeurIPS 2026</title>
+<style>
+:root { color-scheme: light; --ink:#17243b; --body:#475569; --accent:#345b99; --line:#e2e8f0; }
+* { box-sizing:border-box; }
+body { margin:0; background:#fff; color:var(--ink); font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.75; }
+main { max-width:940px; padding:56px 28px 30px; margin:auto; }
+header { text-align:center; padding-bottom:34px; }
+.venue { font-size:.95rem; font-weight:650; color:var(--accent); margin:0 0 16px; }
+h1 { font-size:clamp(1.85rem,4.5vw,2.85rem); line-height:1.2; letter-spacing:-.035em; margin:0 0 22px; }
+.authors { font-size:1.02rem; color:var(--accent); margin:0 auto 8px; max-width:760px; display:flex; flex-wrap:wrap; justify-content:center; column-gap:16px; row-gap:3px; }
+.authors span, .affiliations span { white-space:nowrap; }
+.authors sup, .affiliations sup { font-size:.72em; line-height:0; vertical-align:super; }
+.affiliations { display:flex; flex-wrap:wrap; justify-content:center; gap:3px 18px; margin:0 auto 25px; font-size:.95rem; color:var(--body); }
+.links { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+.resource { display:inline-flex; gap:9px; align-items:center; justify-content:center; background:#22334e; color:white; text-decoration:none; border-radius:999px; padding:10px 20px; font-weight:650; min-height:46px; line-height:1.3; }
+.resource:hover { background:#345b99; }
+.resource svg { width:19px; height:19px; flex:none; }
+a:focus-visible, button:focus-visible { outline:3px solid #7295ca; outline-offset:4px; }
+section { border-top:1px solid var(--line); padding:28px 0; }
+h2 { font-size:1.55rem; line-height:1.3; margin:0 0 15px; letter-spacing:-.025em; }
+#abstract h2 { text-align:center; }
+#abstract p { margin:0 0 14px; color:var(--body); font-size:1.05rem; }
+#abstract p:last-child { margin-bottom:0; }
+.citation-head { display:flex; align-items:center; justify-content:space-between; gap:15px; margin-bottom:12px; }
+.citation-head h2 { margin:0; }
+button { background:#fff; border:1px solid #cbd5e1; border-radius:7px; font:inherit; font-size:.85rem; color:var(--ink); padding:7px 12px; cursor:pointer; }
+button:hover { background:#f1f5f9; }
+pre { background:#f1f5f9; color:#334155; padding:18px; border:1px solid var(--line); border-radius:10px; font-size:.86rem; line-height:1.6; overflow-wrap:anywhere; white-space:pre-wrap; margin:0; }
+footer { text-align:center; color:#64748b; border-top:1px solid var(--line); padding-top:20px; font-size:.85rem; }
+@media(max-width:600px) { main { padding:30px 19px 24px; } header { padding-bottom:27px; } .resource { padding:10px 15px; } #abstract p { font-size:1rem; } section { padding:24px 0; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="venue">NeurIPS 2026 · Evaluation and Data Track</p>
+<h1>Benchmarking Multi-Modal Graph-based Social Media Popularity Prediction</h1>
+<p class="authors">
+  <span>Utkarsh Sahu<sup>1</sup></span>
+  <span>Zhisheng Qi<sup>2</sup></span>
+  <span>Li Zhu<sup>2</sup></span>
+  <span>Yizhao Yang<sup>1</sup></span>
+  <span>Jun Li<sup>1</sup></span>
+  <span>Ryan Rossi<sup>3</sup></span>
+  <span>Yu Wang<sup>2</sup></span>
+</p>
+<p class="affiliations">
+  <span><sup>1</sup> University of Oregon</span>
+  <span><sup>2</sup> University of Georgia</span>
+  <span><sup>3</sup> Adobe Research</span>
+</p>
+<nav class="links" aria-label="Research resources">
+<a class="resource" href="https://arxiv.org/pdf/2606.27539"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg>Paper</a>
+<a class="resource" href="https://github.com/utkarshxsahu/MMG-Pop"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.07c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.15-3.03-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98a4.36 4.36 0 0 1 1.15 3.03c0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.07c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>Code</a>
+<a class="resource" href="https://huggingface.co/datasets/utkarsh-sahu/MMG-Pop"><span aria-hidden="true">🤗</span> Dataset</a>
+</nav>
+</header>
+<section id="abstract">
+<h2>Abstract</h2>
+<p>Social media popularity prediction aims to forecast the future reach or influence of online content from early-stage observations. Accurate prediction enables key downstream applications, such as advertising optimization and strategic content planning by users, creators, and platforms. Despite substantial progress, existing popularity prediction works often fail to jointly consider multimodal content and temporal social interaction signals. Moreover, the literature remains highly fragmented across datasets, modalities, observation windows, prediction targets, and evaluation protocols. This fragmentation prevents fair comparison and obscures a systematic understanding of how textual, visual, temporal, and interaction-based signals jointly shape popularity dynamics.</p>
+<p>To address these challenges, we introduce <strong>MMG-Pop</strong>, a Multi-modal Graph-based Popularity Prediction benchmark, which unifies datasets, modalities, temporal interaction signals, and representative baselines under a standardized evaluation protocol. Furthermore, we propose <strong>MMG-PopNet</strong>, a unified multi-modal graph-based network that jointly models the aforementioned multi-modal signals and graph-structured social interactions. Extensive experiments on MMG-Pop across Bluesky and Reddit platforms demonstrate the superior performance of MMG-PopNet and yield new insights into cross-platform training generalization, multi-task prediction benefits, multi-modality contributions, and LLM prediction limitations. These findings establish a foundation for future research on social dynamics modeling and intervention under heterogeneous modalities and socially-aware agentic ecosystem paradigms.</p>
+</section>
+<section id="citation">
+<div class="citation-head"><h2>Citation</h2><button type="button" id="copy" hidden>Copy BibTeX</button></div>
+<pre id="bibtex">@inproceedings{
+sahu2026benchmarking,
+title={Benchmarking Multi-Modal Graph-based Social Media Popularity Prediction},
+author={Utkarsh Sahu and Zhisheng Qi and Li Zhu and Yizhao Yang and Jun Li and Ryan A. Rossi and Yu Wang},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},
+year={2026},
+url={https://openreview.net/forum?id=kYqjpEOuRi}
+}</pre>
+</section>
+<footer>MMG-Pop · NeurIPS 2026</footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+if (navigator.clipboard && window.isSecureContext) {
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('bibtex').textContent); button.textContent = 'Copied!'; }
+    catch { button.textContent = 'Select and copy manually'; }
+  });
+}
+</script>
+</body>
+</html>
